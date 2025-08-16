@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EEE Education Hub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f7fb;
+      color: #333;
+    }
+    header {
+      background: #004aad;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #003377;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #004aad;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EEE Education Hub</h1>
+    <p>Learn Electrical & Electronic Engineering the Easy Way ⚡</p>
+  </header>
+
+  <nav>
+    <a href="#notes">Notes</a>
+    <a href="#tutorials">Tutorials</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <div id="notes" class="card">
+      <h2>Lecture Notes</h2>
+      <p>Download PDF notes on circuits, electronics, power systems, and communication engineering.</p>
+      <ul>
+        <li><a href="#">Basic Electrical Engineering</a></li>
+        <li><a href="#">Digital Electronics</a></li>
+        <li><a href="#">Power Systems</a></li>
+        <li><a href="#">Control Systems</a></li>
+      </ul>
+    </div>
+
+    <div id="tutorials" class="card">
+      <h2>Tutorials</h2>
+      <p>Step-by-step guides on solving problems and understanding concepts.</p>
+      <ul>
+        <li><a href="#">Ohm's Law Explained</a></li>
+        <li><a href="#">AC vs DC Circuits</a></li>
+        <li><a href="#">Microcontrollers Basics</a></li>
+      </ul>
+    </div>
+
+    <div id="projects" class="card">
+      <h2>Student Projects</h2>
+      <p>Simple EEE project ideas with circuits and explanations.</p>
+      <ul>
+        <li><a href="#">Solar Power System</a></li>
+        <li><a href="#">Arduino Traffic Light</a></li>
+        <li><a href="#">Smart Home Automation</a></li>
+      </ul>
+    </div>
+
+    <div id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Have questions? Reach out!</p>
+      <p>Email: <a href="mailto:eeehub@example.com">eeehub@example.com</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 EEE Education Hub | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
